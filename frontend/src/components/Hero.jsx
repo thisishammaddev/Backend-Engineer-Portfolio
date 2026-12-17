@@ -92,7 +92,7 @@ const Hero = () => {
 
           <motion.div variants={containerVariants} className="mt-12 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
             {[
-              { label: 'Years Experience', value: '3.5+' },
+              { label: 'Years Experience', value: '4+' },
               { label: 'Projects Shipped', value: '55+' },
               { label: 'Client Satisfaction', value: '100%' },
               { label: 'Remote Delivery', value: 'Worldwide' },

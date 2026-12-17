@@ -1,12 +1,12 @@
-﻿export const personalInfo = {
+export const personalInfo = {
   name: "Hammad",
   username: "HammadDevx",
   title: "Full-Stack AI Developer | Backend Systems Architect | ML Engineer",
   tagline: "I build scalable SaaS and AI-powered systems that grow businesses.",
   description:
-    "3.5+ years building AI SaaS products, backend systems, real-time dashboards, and automation tools for startups, clients, and remote product teams. Currently working remotely at Vughy Inc while studying Computer Science at UET Lahore.",
+    "4+ years building AI SaaS products, backend systems, real-time dashboards, and automation tools for startups, clients, and remote product teams. Currently working remotely at Vughy Inc while studying Computer Science at UET Lahore.",
   education: "CS Student - UET Lahore (Batch 2023, 6th Semester)",
-  experience: "3.5+ years",
+  experience: "4+ years",
   location: "Pakistan (Remote)",
   availability: "Available for Freelance Projects"
 };
@@ -129,14 +129,29 @@ export const techStack = {
 
 export const projects = [
   {
+    id: 0,
+    title: "IssueToPR AI",
+    tagline: "AI Agents \u00B7 Developer Tools \u00B7 Flagship Project",
+    category: "AI Agents",
+    problem: "GitHub bug issues take developers hours to investigate, fix, test and review before a pull request is ready.",
+    solution: "A 6-agent AI team (LangGraph + FastAPI + Next.js) that turns a GitHub bug issue into a tested, human-approved pull request. The AI never merges its own code.",
+    tech: ["LangGraph", "FastAPI", "Next.js", "MCP Server", "LangSmith"],
+    outcome: "Live demo with real pull requests, MCP server with 6 tools, and LangSmith tracing.",
+    image:
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=1200",
+    liveUrl: "https://patchloop-web.netlify.app",
+    repoUrl: "https://github.com/thisishammaddev/patchloop-ai",
+    highlightBadge: "FLAGSHIP \u00B7 LIVE"
+  },
+  {
     id: 1,
     title: "VulnGuard AI",
-    tagline: "AI SaaS \u00B7 Web3 Security \u00B7 Flagship Project",
+    tagline: "AI SaaS \u00B7 Web3 Security",
     category: "Web3 Security",
     problem: "Smart contract audits are expensive, slow, and inaccessible.",
     solution: "AI-powered Solidity vulnerability scanner with instant Claude-powered audit reports.",
     tech: ["Next.js 14", "TypeScript", "Claude API", "PostgreSQL", "Stripe"],
-    outcome: "Flagship live product for Web3 teams and auditors.",
+    outcome: "Live product for Web3 teams and auditors.",
     image:
       "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&q=80&w=1200",
     liveUrl: "https://thevulnguardai.tech",
