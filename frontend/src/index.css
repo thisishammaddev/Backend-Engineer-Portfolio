@@ -74,6 +74,7 @@ body {
 }
 .btn-primary {
   display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  white-space: nowrap; flex-shrink: 0;
   min-height: 48px; padding: .8rem 1.6rem; border-radius: 999px;
   background: var(--ink); color: var(--paper); font-weight: 600; font-size: .95rem;
   transition: background .25s ease, transform .25s ease;
@@ -81,6 +82,7 @@ body {
 .btn-primary:hover { background: var(--accent); color: var(--accent-ink); transform: translateY(-1px); }
 .btn-ghost {
   display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  white-space: nowrap; flex-shrink: 0;
   min-height: 48px; padding: .8rem 1.6rem; border-radius: 999px;
   border: 1px solid var(--line); color: var(--ink); font-weight: 600; font-size: .95rem;
   transition: border-color .25s ease, color .25s ease;
