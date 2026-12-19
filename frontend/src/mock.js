@@ -10,6 +10,7 @@ export const personalInfo = {
   availability: "Available immediately",
   github: "https://github.com/thisishammaddev",
   linkedin: "https://www.linkedin.com/in/iamhammaddevx",
+  kaggle: "https://www.kaggle.com/ahmeddevx",
 };
 
 export const metrics = [
@@ -364,5 +365,6 @@ export const contact = {
     { platform: "GitHub", url: "https://github.com/thisishammaddev" },
     { platform: "LinkedIn", url: "https://www.linkedin.com/in/iamhammaddevx" },
     { platform: "Upwork", url: "https://www.upwork.com/freelancers/~015f36a0fd4944aca1" },
+    { platform: "Kaggle", url: "https://www.kaggle.com/ahmeddevx" },
   ],
 };

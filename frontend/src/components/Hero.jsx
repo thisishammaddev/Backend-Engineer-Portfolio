@@ -41,6 +41,10 @@ export default function Hero() {
               className="flex h-12 w-12 items-center justify-center rounded-full border hairline hover:border-[var(--accent)] hover:text-accent2 transition-colors"><Github size={19} /></a>
             <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
               className="flex h-12 w-12 items-center justify-center rounded-full border hairline hover:border-[var(--accent)] hover:text-accent2 transition-colors"><Linkedin size={19} /></a>
+            <a href={personalInfo.kaggle} target="_blank" rel="noopener noreferrer" aria-label="Kaggle profile" title="Kaggle"
+              className="flex h-12 w-12 items-center justify-center rounded-full border hairline hover:border-[var(--accent)] hover:text-accent2 transition-colors">
+              <svg width="17" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.6 2.4v19.2H4.2V2.4h3.4Zm2.1 10.2 6.9-8.2h4.1l-6.4 7.5 7 9.7h-4.1l-5.2-7.4-2.3 2.6v4.8H6.3V2.4h3.4v10.2Z" transform="translate(1.2 0) scale(0.92)"/></svg>
+            </a>
           </div>
         </motion.div>
 
