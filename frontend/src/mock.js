@@ -8,7 +8,7 @@ export const personalInfo = {
   phone: "+92 309 1860907",
   rate: "$12/hr",
   availability: "Available immediately",
-  resumeUrl: "/Hammad-Ehsan-Ullah-Resume.pdf",
+  resumeUrl: "mailto:iamhammaddev03@gmail.com?subject=Resume%20request%20—%20Hammad%20Ehsan%20Ullah",
   github: "https://github.com/thisishammaddev",
   linkedin: "https://www.linkedin.com/in/iamhammaddevx",
 };

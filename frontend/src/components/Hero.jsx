@@ -34,7 +34,7 @@ export default function Hero() {
 
         <motion.div {...fade(0.24)} className="mt-10 flex flex-wrap items-center gap-3">
           <a href="#projects" className="btn-primary">See the work <ArrowDown size={17} /></a>
-          <a href={personalInfo.resumeUrl} download className="btn-ghost"><Download size={17} /> Resume (PDF)</a>
+          <a href={personalInfo.resumeUrl} className="btn-ghost"><Download size={17} /> Request resume</a>
           <div className="flex items-center gap-2 ml-1">
             <a href={personalInfo.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub"
               className="flex h-12 w-12 items-center justify-center rounded-full border hairline hover:border-[var(--accent)] hover:text-accent2 transition-colors"><Github size={19} /></a>

@@ -58,10 +58,10 @@ export default function Contact() {
                 <ArrowUpRight size={20} className="text-faint transition-all group-hover:text-accent2 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             ))}
-            <a href={personalInfo.resumeUrl} download className="card group flex items-center justify-between p-6">
+            <a href={personalInfo.resumeUrl} className="card group flex items-center justify-between p-6">
               <span>
                 <span className="font-display block text-lg font-semibold">Resume</span>
-                <span className="text-sm text-faint">One-page PDF, updated Dec 2026</span>
+                <span className="text-sm text-faint">One-page PDF — sent on request</span>
               </span>
               <Download size={20} className="text-faint transition-colors group-hover:text-accent2" />
             </a>
