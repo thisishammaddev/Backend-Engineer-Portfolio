@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowUpRight, Check, Copy, Download, Mail, Phone } from 'lucide-react';
-import { contact, personalInfo } from '../mock';
+import { contact } from '../mock';
+import { downloadResume } from '../downloadResume';
 import { Reveal } from './Reveal';
 
 export default function Contact() {
@@ -58,13 +59,13 @@ export default function Contact() {
                 <ArrowUpRight size={20} className="text-faint transition-all group-hover:text-accent2 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             ))}
-            <a href={personalInfo.resumeUrl} className="card group flex items-center justify-between p-6">
+            <button type="button" onClick={downloadResume} className="card group flex w-full items-center justify-between p-6 text-left">
               <span>
                 <span className="font-display block text-lg font-semibold">Resume</span>
-                <span className="text-sm text-faint">One-page PDF — sent on request</span>
+                <span className="text-sm text-faint">One-page PDF — direct download</span>
               </span>
               <Download size={20} className="text-faint transition-colors group-hover:text-accent2" />
-            </a>
+            </button>
           </div>
         </Reveal>
       </div>

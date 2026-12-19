@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowDown, ArrowUpRight, Download, Github, Linkedin, MapPin } from 'lucide-react';
 import { marqueeItems, metrics, personalInfo } from '../mock';
+import { downloadResume } from '../downloadResume';
 
 const fade = (delay) => ({
   initial: { opacity: 0, y: 28 },
@@ -34,7 +35,7 @@ export default function Hero() {
 
         <motion.div {...fade(0.24)} className="mt-10 flex flex-wrap items-center gap-3">
           <a href="#projects" className="btn-primary">See the work <ArrowDown size={17} /></a>
-          <a href={personalInfo.resumeUrl} className="btn-ghost"><Download size={17} /> Request resume</a>
+          <button type="button" onClick={downloadResume} className="btn-ghost"><Download size={17} /> Download resume</button>
           <div className="flex items-center gap-2 ml-1">
             <a href={personalInfo.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub"
               className="flex h-12 w-12 items-center justify-center rounded-full border hairline hover:border-[var(--accent)] hover:text-accent2 transition-colors"><Github size={19} /></a>

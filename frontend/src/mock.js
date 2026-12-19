@@ -8,7 +8,6 @@ export const personalInfo = {
   phone: "+92 309 1860907",
   rate: "$12/hr",
   availability: "Available immediately",
-  resumeUrl: "mailto:iamhammaddev03@gmail.com?subject=Resume%20request%20—%20Hammad%20Ehsan%20Ullah",
   github: "https://github.com/thisishammaddev",
   linkedin: "https://www.linkedin.com/in/iamhammaddevx",
 };
@@ -325,7 +324,7 @@ export const competitions = [
     title: "Novartis Breast Cancer Progression Prediction",
     org: "Kaggle Competition · In Progress",
     detail: "Day-99 landmark survival ranking with domain-stratified Harrell's C-index. Iterating daily: feature engineering, Cox models, and patient-history features.",
-    stat: "0.67", statLabel: "verified public score, improving",
+    stat: "0.68", statLabel: "verified public score, improving",
   },
   {
     title: "AI Training & Evaluation",
