@@ -1,36 +1,31 @@
-import React, { useEffect } from 'react';
-import './App.css';
+import React from 'react';
 import { ThemeProvider } from './context/ThemeContext';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
-import Services from './components/Services';
-import TechStack from './components/TechStack';
+import Experience from './components/Experience';
 import Projects from './components/Projects';
+import TechStack from './components/TechStack';
+import Services from './components/Services';
+import Competitions from './components/Competitions';
 import Testimonials from './components/Testimonials';
-import GitHub from './components/GitHub';
 import Process from './components/Process';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
 function App() {
-  useEffect(() => {
-    // Smooth scroll behavior
-    document.documentElement.style.scrollBehavior = 'smooth';
-  }, []);
-
   return (
     <ThemeProvider>
-      <div className="App app-shell transition-colors duration-300">
-        <div className="app-noise" aria-hidden="true" />
+      <div className="min-h-screen bg-paper transition-colors duration-300">
         <Header />
-        <main className="app-main">
+        <main>
           <Hero />
           <About />
-          <Services />
-          <TechStack />
+          <Experience />
           <Projects />
-          <GitHub />
+          <TechStack />
+          <Services />
+          <Competitions />
           <Testimonials />
           <Process />
           <Contact />
