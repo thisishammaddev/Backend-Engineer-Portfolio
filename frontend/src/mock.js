@@ -4,7 +4,7 @@ export const personalInfo = {
   title: "Full Stack AI Engineer",
   subtitle: "Backend & AI Systems Architect",
   location: "Lahore, Pakistan · 100% Remote",
-  email: "iamhammaddev03@gmail.com",
+  email: "hammad@iamhammaddevx.app",
   phone: "+92 309 1860907",
   rate: "$12/hr",
   availability: "Available immediately",
@@ -359,7 +359,7 @@ export const process = [
 ];
 
 export const contact = {
-  email: "iamhammaddev03@gmail.com",
+  email: "hammad@iamhammaddevx.app",
   phone: "+92 309 1860907",
   social: [
     { platform: "GitHub", url: "https://github.com/thisishammaddev" },
