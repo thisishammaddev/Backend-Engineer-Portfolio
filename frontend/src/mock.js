@@ -54,7 +54,7 @@ export const experience = [
   {
     role: "Team Lead",
     company: "CodeBuddy",
-    period: "May 2026",
+    period: "May 2026 — Present",
     type: "Remote",
     points: [
       "Leading delivery for a development team: architecture decisions, code review, and shipping cadence.",
@@ -63,7 +63,7 @@ export const experience = [
   {
     role: "Lead Developer",
     company: "islooloop",
-    period: "May 2026",
+    period: "May 2026 — Present",
     type: "Remote",
     points: [
       "Owning technical direction and core development for the product, including its live server infrastructure.",
@@ -72,7 +72,7 @@ export const experience = [
   {
     role: "Founder",
     company: "VulnGuard AI",
-    period: "Mar 2025",
+    period: "Mar 2025 — Present",
     type: "Product",
     points: [
       "Built and run an AI-powered Solidity vulnerability scanner (thevulnguardai.tech) giving instant audit reports to Web3 teams.",
@@ -81,7 +81,7 @@ export const experience = [
   {
     role: "Technical QA Specialist (Contract)",
     company: "Call Confident LLC · AIDialer",
-    period: "Dec 2026",
+    period: "Dec 2026 — Present",
     type: "Contract · Remote",
     points: [
       "Voice-AI platform QA: 38 bugs documented on day one across call flows, voice quality, and safety checks (do-not-contact, consent, scheduling rules).",
