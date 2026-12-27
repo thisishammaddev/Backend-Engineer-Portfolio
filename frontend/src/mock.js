@@ -44,7 +44,7 @@ export const experience = [
   {
     role: "Backend Engineer",
     company: "Diamond Bayou",
-    period: "Jan 2026 — Present",
+    period: "Jan 2026",
     type: "Remote",
     points: [
       "Backend systems for production products — APIs, data layers, and service reliability.",
@@ -54,7 +54,7 @@ export const experience = [
   {
     role: "Team Lead",
     company: "CodeBuddy",
-    period: "May 2026 — Present",
+    period: "May 2026",
     type: "Remote",
     points: [
       "Leading delivery for a development team: architecture decisions, code review, and shipping cadence.",
@@ -63,7 +63,7 @@ export const experience = [
   {
     role: "Lead Developer",
     company: "islooloop",
-    period: "May 2026 — Present",
+    period: "May 2026",
     type: "Remote",
     points: [
       "Owning technical direction and core development for the product, including its live server infrastructure.",
@@ -72,7 +72,7 @@ export const experience = [
   {
     role: "Founder",
     company: "VulnGuard AI",
-    period: "Mar 2025 — Present",
+    period: "Mar 2025",
     type: "Product",
     points: [
       "Built and run an AI-powered Solidity vulnerability scanner (thevulnguardai.tech) giving instant audit reports to Web3 teams.",
@@ -91,7 +91,7 @@ export const experience = [
   {
     role: "Freelance Full Stack AI Engineer",
     company: "Clients worldwide",
-    period: "Mar 2022 — Present",
+    period: "Mar 2022",
     type: "Freelance · Remote",
     points: [
       "55+ projects delivered with a 5-star record: AI SaaS, automation pipelines, trading systems, scraping infrastructure, and client websites.",
