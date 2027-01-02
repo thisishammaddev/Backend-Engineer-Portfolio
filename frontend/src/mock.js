@@ -30,7 +30,7 @@ export const about = {
   paragraphs: [
     "I'm Hammad, a Full Stack AI Engineer who builds the systems behind AI products — multi-agent workflows, real-time voice pipelines, and the backends that keep them fast, observable, and reliable in production.",
     "My flagship, IssueToPR AI, runs a 6-agent team that turns a GitHub bug issue into a tested, human-approved pull request. Around it: an AI Solidity scanner used by Web3 teams, a ~250ms real-time AI interview copilot, an autonomous traffic system that cut ambulance wait from 110s to 10s, and a municipal response platform with live pothole detection.",
-    "I work 100% remotely with founders and product teams worldwide — currently Backend Engineer at Diamond Bayou, Team Lead at CodeBuddy, and Lead Developer at islooloop — and I also evaluate and rank LLM responses and work on SFT/RLHF training data.",
+    "I work 100% remotely with founders and product teams worldwide — Team Lead at CodeBuddy, previously Backend Engineer at Diamond Bayou (Jan–Nov 2026) and Lead Developer at islooloop (May–Dec 2026). Recent work includes SunoNote, offline Urdu/English voice notes with on-device TinyASR, plus ML/neural-network work: Kaggle survival modelling, YOLOv8 detection, CNN/Vision Transformer and RandomForest IoT prediction. I also evaluate and rank LLM responses and work on SFT/RLHF training data.",
   ],
   highlights: [
     "Multi-agent architecture: LangGraph, MCP servers, LangSmith tracing",
@@ -44,11 +44,11 @@ export const experience = [
   {
     role: "Backend Engineer",
     company: "Diamond Bayou",
-    period: "Jan 2026",
+    period: "Jan 2026 — Nov 2026",
     type: "Remote",
     points: [
-      "Backend systems for production products — APIs, data layers, and service reliability.",
-      "Working across the stack where needed: TypeScript services, PostgreSQL, deployment pipelines.",
+      "Backend for Diamond Bayou jewelry e-commerce (diamondbayou.com) with Mr. Fredrick Jones: PHP/CodeIgniter catalogs, ring builder, cart/checkout, custom-design, wholesale, affiliate and admin workflows on MySQL/Redis.",
+      "Implemented Stripe PaymentIntent server-side checks and Plaid Identity verification flow (config-gated), EasyPost shipping rates and supplier catalog imports.",
     ],
   },
   {
@@ -63,7 +63,7 @@ export const experience = [
   {
     role: "Lead Developer",
     company: "islooloop",
-    period: "May 2026 — Present",
+    period: "May 2026 — Dec 2026",
     type: "Remote",
     points: [
       "Owning technical direction and core development for the product, including its live server infrastructure.",
@@ -81,8 +81,8 @@ export const experience = [
   {
     role: "Technical QA Specialist (Contract)",
     company: "Call Confident LLC · AIDialer",
-    period: "Dec 2026 — Present",
-    type: "Contract · Remote",
+    period: "Dec 2026",
+    type: "Contract · Remote · Paused",
     points: [
       "Voice-AI platform QA: 38 bugs documented on day one across call flows, voice quality, and safety checks (do-not-contact, consent, scheduling rules).",
       "Structured test plans and reproducible bug reports for a production AI dialer.",
@@ -104,14 +104,68 @@ const img = (id) => `https://images.unsplash.com/${id}?auto=format&fit=crop&q=80
 
 export const projects = [
   {
-    id: 1, title: "IssueToPR AI (PatchLoop)", category: "AI Agents", badge: "Flagship · Live",
+    id: 1, title: "IssueToPR AI", category: "AI Agents", badge: "Flagship · Live",
     tagline: "6-agent AI dev team: GitHub issue → tested, human-approved PR",
     solution: "LangGraph + FastAPI + Next.js system where six agents — Issue Analyst, Planner, Code Investigator, Developer, Tester, Code Reviewer — analyze a bug, write the fix, run tests, and review their own work. A human approves before any PR is created; the AI never merges its own code. Works on your repos and any public repo via automatic fork flow.",
     outcome: "Live with real PRs · custom MCP (8 tools) + Render MCP · 6-layer guardrails · full LangSmith tracing",
     tech: ["LangGraph", "FastAPI", "Next.js", "MCP", "SQLite", "Guardrails", "LangSmith"],
-    image: img("photo-1555066931-4365d14bab8c"),
-    liveUrl: "https://patchloop-web.netlify.app",
-    repoUrl: "https://github.com/thisishammaddev/patchloop-ai",
+    image: "/images/issuetopr.webp",
+    liveUrl: "https://issuetopr-web.netlify.app",
+    repoUrl: "https://github.com/thisishammaddev/issuetopr-ai",
+  },
+  {
+    id: 23, title: "Diamond Bayou", category: "Client Work", badge: "Live Client Platform",
+    tagline: "Jewelry e-commerce: diamonds, ring builder & checkout",
+    solution: "PHP/CodeIgniter jewelry commerce platform built with Mr. Fredrick Jones: natural/lab-grown/colored diamond and jewelry catalogs, search/filters, ring and jewelry builders, cart/checkout, accounts/wishlist, custom-design requests, wholesale, affiliate storefronts and staff admin. Backend on MySQL with Redis sessions; Stripe PaymentIntent server-side amount checks, Plaid Identity verification implemented and config-gated for high-value holds, EasyPost shipping rates, and supplier catalog imports.",
+    outcome: "Live at diamondbayou.com · Backend Engineer Jan–Nov 2026",
+    tech: ["PHP", "CodeIgniter", "MySQL", "Redis", "Stripe", "Plaid", "EasyPost"],
+    image: "/images/diamond-bayou.webp",
+    liveUrl: "https://diamondbayou.com",
+  },
+  {
+    id: 24, title: "SunoNote", category: "AI/ML", badge: "Live · On-Device AI",
+    tagline: "Offline Urdu & English voice notes with TinyASR",
+    solution: "Record or drop audio/video and get a transcript entirely in the browser using Telegram TinyASR neural speech models — no audio leaves the device. Urdu Nastaliq with inline English plus English pack, saved/searchable notes, copy/export, animated homepage. Netlify frontend and backend with GitHub Actions CI and auto-deploy on push.",
+    outcome: "Live at sunonote.netlify.app · Urdu + English on-device",
+    tech: ["TinyASR", "JavaScript", "Netlify Functions", "GitHub Actions", "CI/CD"],
+    image: "/images/sunonote.webp",
+    liveUrl: "https://sunonote.netlify.app",
+    repoUrl: "https://github.com/thisishammaddev/sunonote",
+  },
+  {
+    id: 25, title: "PropStream NA / GA API", category: "Client Work",
+    tagline: "Real-estate data API work for NA & GA",
+    solution: "PropStream real-estate data API work covering NA and GA property data, built with Mr. Fredrick Jones alongside Diamond Bayou: structured property/owner data access for downstream lead and reporting workflows, with server-side validation and clean API contracts.",
+    outcome: "Client API delivery with Mr. Fredrick Jones",
+    tech: ["REST API", "Node.js", "Python", "Real-Estate Data"],
+    image: "/images/propstream-api.webp",
+  },
+  {
+    id: 26, title: "AIDialer — Voice-AI QA", category: "Client Work", badge: "Contract · Paused",
+    tagline: "Technical QA for a production AI dialer",
+    solution: "Technical QA contract with Dan Domer at Call Confident LLC: structured testing of voice-AI call flows, voice quality, scheduling, consent and do-not-contact safety rules, permissions, recordings and phone-size pages, with reproducible bug reports and a QA plan.",
+    outcome: "38 bugs documented on day one",
+    tech: ["Voice AI", "QA", "Test Plans", "Safety Checks"],
+    image: "/images/aidialer.webp",
+  },
+  {
+    id: 27, title: "Novartis Kaggle — Survival ML", category: "AI/ML", badge: "Kaggle · 0.68",
+    tagline: "Breast-cancer progression survival ranking",
+    solution: "Neural/ML survival modelling for the Novartis Kaggle competition: CoxPH, ExtraTrees hazard models and blending under a strict proof gate — same folds/seeds, exact diffs, submit only on verified OOF gain. ExtraTrees blend lifted OOF 0.6444 to 0.6467.",
+    outcome: "Public score 0.68 · best OOF 0.6467",
+    tech: ["Python", "ExtraTrees", "CoxPH", "scikit-learn", "Kaggle"],
+    image: "/images/novartis-ml.webp",
+    liveUrl: "https://www.kaggle.com/ahmeddevx",
+  },
+  {
+    id: 28, title: "IoT Smart Bin — ML Monitoring", category: "AI/ML", badge: "Live",
+    tagline: "Arduino fill-level sensing + RandomForest prediction",
+    solution: "IoT semester project live on Oracle: Arduino Uno ultrasonic sensing, Python serial bridge, FastAPI dashboard and ML API. A RandomForest pipeline predicts full/not-full from fill level and distance, with live gauge, alerts and history chart, deployed separately from the SMRS final-year project via GitHub-first workflow.",
+    outcome: "Live at iot-smart-bin.duckdns.org · model_loaded true",
+    tech: ["Arduino", "ESP8266", "FastAPI", "RandomForest", "scikit-learn"],
+    image: "/images/iot-smart-bin.webp",
+    liveUrl: "https://iot-smart-bin.duckdns.org",
+    repoUrl: "https://github.com/thisishammaddev/IoT-Smart-Bin-Monitoring",
   },
   {
     id: 2, title: "VulnGuard AI", category: "Web3", badge: "Live Product",
@@ -119,7 +173,7 @@ export const projects = [
     solution: "Instant AI-powered audit reports for Solidity contracts — vulnerability detection and security analysis that makes audits accessible to Web3 teams without the weeks-long wait.",
     outcome: "Live product at thevulnguardai.tech",
     tech: ["Next.js", "TypeScript", "Claude API", "PostgreSQL"],
-    image: img("photo-1639762681485-074b7f938ba0"),
+    image: "/images/vulnguard.webp",
     liveUrl: "https://thevulnguardai.tech",
   },
   {
@@ -146,7 +200,7 @@ export const projects = [
     solution: "Final Year Project prototype for one municipal office across 3 zones: smart-bin telemetry, complaint-to-job workflow, contractor scorecards, and YOLOv8 pothole detection. I own the infrastructure, backend (46 endpoints), and officer dashboard — both live.",
     outcome: "Pothole model AP50 0.564 · Milestone 1 passed",
     tech: ["Node.js", "Prisma", "MySQL", "Socket.IO", "YOLOv8", "ONNX"],
-    image: img("photo-1477959858617-67f85cf4f1df"),
+    image: "/images/smrs.webp",
     liveUrl: "https://smrs-dash.duckdns.org",
   },
   {
@@ -211,12 +265,13 @@ export const projects = [
     repoUrl: "https://github.com/thisishammaddev/Orbit-Controls",
   },
   {
-    id: 13, title: "WorkFromLogger", category: "SaaS & Platforms",
+    id: 13, title: "WFHLogger", category: "SaaS & Platforms",
     tagline: "Multi-tenant time tracking & productivity platform",
-    solution: "Enterprise-grade time tracking with strict role-based tenant isolation, real-time observability, and audit-ready billing.",
-    outcome: "Multi-tenant SaaS with RBAC isolation",
-    tech: ["JavaScript", "Node.js", "RBAC", "Real-Time"],
-    image: img("photo-1501139083538-0139583c060f"),
+    solution: "Multi-tenant workforce time-tracking SaaS: 4-role RBAC with company isolation, Socket.IO real-time monitoring, Python desktop tracker with screenshots, Stripe subscriptions, attendance, idle detection, keyboard/mouse and app/website analytics, leave, timesheets, payroll and PDF/Excel reports.",
+    outcome: "Live multi-tenant SaaS at wfhlogger.com",
+    tech: ["React", "Node.js", "Socket.IO", "PostgreSQL", "Stripe", "RBAC"],
+    image: "/images/wfhlogger.webp",
+    liveUrl: "https://wfhlogger.com",
   },
   {
     id: 14, title: "REChain", category: "AI SaaS",
@@ -251,7 +306,7 @@ export const projects = [
     solution: "Real-time detection of five student behaviors from images with out-of-distribution rejection and a clean web interface.",
     outcome: "Open-source on GitHub",
     tech: ["Python", "CNN", "Vision Transformer", "PyTorch"],
-    image: img("photo-1509062522246-3755977927d7"),
+    image: "/images/classroom.webp",
     repoUrl: "https://github.com/thisishammaddev/AI-powered-classroom-monitoring-using-CNN-Vision-Transformer",
   },
   {
@@ -303,7 +358,7 @@ export const projects = [
 ];
 
 export const skillGroups = [
-  { title: "AI & Agents", items: ["LangGraph", "LangChain", "Multi-Agent Systems", "MCP Servers", "RAG / Pinecone", "Claude · OpenAI · Groq · Gemini", "LangSmith", "SFT / RLHF", "LLM Evaluation"] },
+  { title: "AI & Agents", items: ["LangGraph", "LangChain", "Multi-Agent Systems", "MCP Servers", "RAG / Pinecone", "Claude · OpenAI · Groq · Gemini", "LangSmith", "SFT / RLHF", "LLM Evaluation", "TinyASR / Neural ASR", "YOLOv8 / ONNX", "CNN / Vision Transformer", "scikit-learn"] },
   { title: "Backend", items: ["Python / FastAPI", "Node.js / Express", "TypeScript", "REST · GraphQL · gRPC", "WebSockets", ".NET / C#", "Redis"] },
   { title: "Frontend", items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"] },
   { title: "Data", items: ["PostgreSQL", "MongoDB", "MySQL", "Redis", "Elasticsearch", "Supabase"] },
@@ -343,6 +398,8 @@ export const certifications = [
 ];
 
 export const testimonials = [
+  { name: "Mr. Fredrick Jones", role: "Client — Diamond Bayou & PropStream NA/GA", text: "Worked with Hammad on building Diamond Bayou jewelry e-commerce and PropStream NA/GA API work." },
+  { name: "Dan Domer", role: "Call Confident LLC — AIDialer", text: "Hired Hammad for AIDialer voice-AI technical QA in December 2026; 38 bugs documented on day one across call flows and safety checks." },
   { name: "Muhammad Sharique", role: "Telecommunication Officer, Germany", text: "Hammad built CopilotMeet with strong technical execution and clear communication. The real-time AI interview experience was delivered with care and professionalism." },
   { name: "Nicholas O.", role: "CEO & Founder, TechStart Inc, USA", text: "Hammad delivered our SaaS MVP in record time without cutting corners. His code quality and communication were exceptional. We've since hired him for three more projects." },
   { name: "Saikat G.", role: "Founder & CTO, New Zealand", text: "Working with Hammad was seamless. He understood our complex data pipeline requirements and built a solution that scaled beautifully. Highly technical and reliable." },

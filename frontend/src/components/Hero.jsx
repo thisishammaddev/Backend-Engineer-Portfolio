@@ -57,7 +57,7 @@ export default function Hero() {
           ))}
         </motion.div>
 
-        <motion.a {...fade(0.4)} href="https://patchloop-web.netlify.app" target="_blank" rel="noopener noreferrer"
+        <motion.a {...fade(0.4)} href="https://issuetopr-web.netlify.app" target="_blank" rel="noopener noreferrer"
           className="group mt-10 flex flex-col gap-2 rounded-2xl bg-accent-soft p-6 sm:flex-row sm:items-center sm:justify-between md:p-8">
           <div>
             <p className="kicker mb-2">Flagship — IssueToPR AI</p>
